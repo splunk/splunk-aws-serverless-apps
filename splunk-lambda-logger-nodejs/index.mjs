@@ -1,4 +1,6 @@
 /**
+ * index.mjs
+ * 
  * Demo example of Splunk Logger for AWS Lambda (Node.js 24+)
  *
  * This function logs to a Splunk host using Splunk's HTTP Event Collector API.
@@ -16,6 +18,13 @@
  * Optional Environment Variables:
  * - SPLUNK_HEC_REJECT_UNAUTHORIZED: Set to 'false' to disable SSL certificate validation
  *   (useful for self-signed certificates in development; not recommended for production)
+ *
+ * Reference:
+ * https://github.com/splunk/splunk-javascript-logging
+ * https://github.com/splunk/splunk-aws-serverless-apps
+ * 
+ * Copyright 2026 CISCO Splunk
+ * License: MIT
  */
 import { Logger as SplunkLogger } from './splunklogger.mjs';
 

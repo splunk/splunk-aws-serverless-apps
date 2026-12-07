@@ -1,6 +1,13 @@
 /** 
  * splunklogger.mjs
- * Splunk Logger (Community)
+ * Splunk Logger module for Node.js Community
+ * 
+ * Reference:
+ * https://github.com/splunk/splunk-javascript-logging
+ * https://github.com/splunk/splunk-aws-serverless-apps
+ * 
+ * Copyright 2026 CISCO Splunk
+ * License: MIT
  */
 
 import { createRequire } from 'node:module';
