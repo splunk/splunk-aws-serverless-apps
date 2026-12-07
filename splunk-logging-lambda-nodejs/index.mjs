@@ -12,7 +12,7 @@
  * To create a new token for this Lambda function, refer to Splunk Docs:
  * http://docs.splunk.com/Documentation/Splunk/latest/Data/UsetheHTTPEventCollector#Create_an_Event_Collector_token
  */
-import { Logger as SplunkLogger } from './lib/mysplunklogger.mjs';
+import { Logger as SplunkLogger } from './splunklogger.mjs';
 
 const loggerConfig = {
     url: process.env.SPLUNK_HEC_URL,
